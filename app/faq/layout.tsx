@@ -1,0 +1,14 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "FAQ | " + (process.env.NEXT_PUBLIC_SITE_NAME || "STAR NETWORK"),
+  description: "Frequently asked questions about STAR NETWORK internet services",
+};
+
+export default function FAQLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return <>{children}</>;
+}
